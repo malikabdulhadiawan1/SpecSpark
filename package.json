@@ -1,0 +1,60 @@
+{
+  "name": "specspark",
+  "version": "1.0.0",
+  "description": "SpecSpark - Bright, intuitive Windows hardware specs & health monitor",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "dev:renderer": "vite",
+    "build": "vite build",
+    "start": "vite build && electron .",
+    "dev": "concurrently -k \"vite\" \"wait-on http://localhost:5173 && electron .\"",
+    "dist:portable": "vite build && electron-builder --win portable",
+    "dist:installer": "vite build && electron-builder --win nsis"
+  },
+  "build": {
+    "appId": "com.specspark.app",
+    "productName": "SpecSpark",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "electron/**/*"
+    ],
+    "extraResources": [
+      {
+        "from": "sensor-bridge/bin",
+        "to": "sensor-bridge",
+        "filter": ["**/*"]
+      }
+    ],
+    "win": {
+      "icon": "build/icon.ico",
+      "requestedExecutionLevel": "asInvoker",
+      "target": [
+        {
+          "target": "portable",
+          "arch": ["x64"]
+        }
+      ]
+    },
+    "portable": {
+      "artifactName": "SpecSpark-Portable.exe",
+      "requestExecutionLevel": "admin"
+    }
+  },
+  "dependencies": {
+    "lucide-react": "^0.469.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "systeminformation": "^5.23.14"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.9",
+    "@vitejs/plugin-react": "^4.3.4",
+    "electron": "^35.0.0",
+    "electron-builder": "^26.18.0",
+    "tailwindcss": "^4.0.9",
+    "vite": "^6.2.0"
+  }
+}
