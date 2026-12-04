@@ -28,11 +28,11 @@ Most PC spec checkers either feel stuck in 2008 (like Speccy) or throw 200 raw s
 
 ---
 
-## 📥 Option 1: Download Portable `.exe` (No Installation Needed)
+## 📥 Option 1: Download Windows Installer (Recommended — Instant Launch)
 
 1. Go to the [**Releases**](https://github.com/malikabdulhadiawan1/SpecSpark/releases) tab of this repository.
-2. Download **`SpecSpark-Portable.exe`**.
-3. Double-click to run!
+2. Download **`SpecSpark-Setup.exe`** and run the installer.
+3. Launch **SpecSpark** anytime from your **Desktop icon** or **Start Menu**!
    - *Note:* Windows will ask for Administrator permission (UAC) once so the bundled LibreHardwareMonitor engine can read live CPU, GPU, Motherboard, Fan, and Drive temperatures.
    - *SmartScreen:* Since this is an indie open-source build without a paid signing certificate, click **More info → Run anyway** on the first launch.
 
