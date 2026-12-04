@@ -19,8 +19,9 @@ import { IconBadge, CopyPill } from '../components/Visuals';
 
 const WALLET_BEP20 = '0xd4B5A048a9929F44E98D9FCc7920F314ED60e86b';
 const SUPPORT_EMAIL = 'uppercase.space@gmail.com';
+const GITHUB_REPO = 'https://github.com/malikabdulhadiawan1/SpecSpark';
 const SHARE_MESSAGE =
-  'Check out SpecSpark — a bright, colorful & intuitive Windows PC specs, HWID, drive health & live temperature monitor! Made by Uppercase.space with <3 | Product of Pakistan 🇵🇰';
+  'Check out SpecSpark — a bright, colorful & intuitive Windows PC specs, HWID, drive health & live temperature monitor! Free & Open Source: https://github.com/malikabdulhadiawan1/SpecSpark — Made by Uppercase.space with <3 | Product of Pakistan 🇵🇰';
 
 export default function AboutView({
   darkMode,
@@ -51,8 +52,9 @@ export default function AboutView({
     setUpdateStatus('checking');
     setTimeout(() => {
       setUpdateStatus('latest');
+      openExternal(`${GITHUB_REPO}/releases`);
       setTimeout(() => setUpdateStatus('idle'), 4500);
-    }, 900);
+    }, 600);
   };
 
   const handleClearCache = async () => {

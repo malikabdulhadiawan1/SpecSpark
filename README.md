@@ -30,7 +30,7 @@ Most PC spec checkers either feel stuck in 2008 (like Speccy) or throw 200 raw s
 
 ## 📥 Option 1: Download Portable `.exe` (No Installation Needed)
 
-1. Go to the [**Releases**](../../releases) tab of this repository.
+1. Go to the [**Releases**](https://github.com/malikabdulhadiawan1/SpecSpark/releases) tab of this repository.
 2. Download **`SpecSpark-Portable.exe`**.
 3. Double-click to run!
    - *Note:* Windows will ask for Administrator permission (UAC) once so the bundled LibreHardwareMonitor engine can read live CPU, GPU, Motherboard, Fan, and Drive temperatures.
@@ -46,8 +46,8 @@ Most PC spec checkers either feel stuck in 2008 (like Speccy) or throw 200 raw s
 
 ### Run in Development / Local Mode
 ```powershell
-git clone https://github.com/YOUR_USERNAME/specspark.git
-cd specspark
+git clone https://github.com/malikabdulhadiawan1/SpecSpark.git
+cd SpecSpark
 npm install
 npm start
 ```
